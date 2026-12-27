@@ -181,4 +181,4 @@ body { padding-bottom: 4.5rem; }
 .switch a[aria-current] { background: #fff; color: #111; }
 .switch :focus-visible { outline: 3px solid #6bb5ff; }
 .switch .s { display: none; }
-@media (max-width: 46rem) { .switch { justify-content: space-between; gap: 0; padding: .4rem .35rem; font-size: .875rem; } .switch a { padding: .75rem .55rem; } .switch .l { display: none; } .switch .s { display: inline; } }
+@media (max-width: 62rem) { .switch { justify-content: space-between; } .switch .l { display: none; } .switch .s { display: block; } .switch b { flex: 1; text-align: center; } .switch a.s { padding: .7rem 1.1rem; font-size: 1.1rem; background: #333; } }
