@@ -15,7 +15,9 @@ main { max-width: 70rem; margin: 0 auto; padding: clamp(1.5rem, 5vw, 3.5rem) cla
 .logo { display: block; width: min(100%, 19rem); height: auto; color: #b81f26; }
 h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.15; letter-spacing: -.02em; margin: 1.75rem 0 .5rem; }
 p { margin: 0; max-width: 38rem; }
-ul { list-style: none; margin: 2rem 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+ul { list-style: none; margin: 2rem 0; padding: 0; display: grid; gap: 1.5rem; }
+@media (min-width: 34rem) { ul { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 60rem) { ul { grid-template-columns: repeat(4, 1fr); } }
 li a { display: block; background: #fff; border-radius: 8px; overflow: hidden; color: inherit; text-decoration: none; font-weight: 700; font-size: 1.0625rem; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
 li a:hover, li a:focus-visible { outline: 4px solid #b81f26; }
 li span { display: block; padding: .9rem 1.1rem; }
