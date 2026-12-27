@@ -36,7 +36,6 @@ a:hover { text-decoration-thickness: 2px; }
 .home .hero { overflow-x: clip; }
 .front { display: grid; gap: 2rem; padding-top: clamp(.75rem, 2vw, 1.5rem); }
 .front h1 { color: var(--red); max-width: 40rem; }
-.fresh { display: block; margin-top: .3em; color: var(--navy); font-weight: 500; font-size: clamp(1.6rem, 6.4vw, 2.6rem); text-transform: uppercase; letter-spacing: .1em; line-height: 1; }
 .front .lead { margin-top: 1rem; max-width: none; }
 .front .buttons { margin-top: 1.25rem; }
 .counter { display: block; width: 100%; height: auto; overflow: visible; align-self: end; }
@@ -147,7 +146,6 @@ h3 { font-size: 1.25rem; }
 .hero { border: solid #8a5a34; border-width: 14px 0 0; }
 .home .hero { overflow: hidden; }
 .logo { color: #f6f4ea; }
-.fresh { font-family: "Cabin Sketch", cursive; font-weight: 700; color: var(--red); letter-spacing: .06em; }
 .btn { color: #26332e; } .btn:hover { background: #fff; border-color: #fff; }
 .btn.line { border-style: dashed; } .btn.line:hover { color: #26332e; }
 .btn.yellow { background: var(--red); border-color: var(--red); color: #26332e; }

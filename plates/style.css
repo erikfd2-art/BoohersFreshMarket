@@ -54,7 +54,6 @@ h2 { font-size: clamp(2.4rem, 5.6vw, 4.5rem); }
 .shot > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
 .shot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(20, 13, 9, .72), rgba(20, 13, 9, .45) 45%, rgba(20, 13, 9, 0) 75%); }
 .shot > div { position: relative; z-index: 1; max-width: 44rem; }
-.shot .fresh { display: block; margin-top: .3em; font-size: clamp(1.7rem, 3.4vw, 2.75rem); }
 .shot .lead { margin-top: .9rem; font-size: 1.3rem; }
 .feed { width: 100%; max-width: 524px; margin: 0 auto; padding: 1.5rem 12px; }
 .feed h2 { font-size: 2.5rem; color: var(--gold); } .feed h2, .feed > p { padding: 0 .3rem; } .feed > p { margin: .5rem 0 1rem; color: var(--soft); }

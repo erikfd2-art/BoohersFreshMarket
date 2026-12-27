@@ -27,7 +27,6 @@ h3 { font-size: 1.1875rem; font-weight: 700; line-height: 1.3; }
 .btn:hover { background: var(--green); }
 .side { background: var(--green); color: #fff; padding: 1.25rem; text-align: center; }
 .side .name { display: block; max-width: 17rem; margin: 0 auto; color: #fff; text-decoration: none; }
-.side .fresh { display: block; font-family: "Instrument Sans", sans-serif; text-transform: none; line-height: 1.3; margin-top: .4rem; font-size: 1.25rem; font-weight: 600; color: var(--pink); }
 .side nav { display: flex; justify-content: center; gap: .25rem; margin-top: .9rem; }
 .side nav a { padding: .55rem .9rem; font-weight: 700; text-decoration: none; }
 .side nav a:hover, .side nav a[aria-current] { background: var(--pink); color: var(--green); }

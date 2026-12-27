@@ -42,7 +42,6 @@ h1, h2, h3 { line-height: 1.05; font-weight: 800; letter-spacing: -.02em; text-w
 a.tile:hover .art { transform: scale(1.06); }
 .hello { background: var(--tomato); color: #fff; justify-content: space-between; gap: 1.25rem; }
 .hello .logo { max-width: 34rem; }
-.hello .fresh { display: block; margin-top: .3em; font-size: clamp(1.5rem, 3.6vw, 2.4rem); font-weight: 600; }
 .hello .lead { font-size: 1.25rem; }
 .buttons { display: flex; flex-wrap: wrap; gap: .6rem; }
 .feed { background: var(--ink); color: #fff; padding: 1.1rem 12px 12px; width: 100%; max-width: 524px; justify-self: center; }

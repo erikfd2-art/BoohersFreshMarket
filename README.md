@@ -1,4 +1,4 @@
-# Booher's Fresh Market website
+# Booher's website
 
 The home page (`index.html`) is a style picker. Each folder holds the full three-page site in one style:
 
