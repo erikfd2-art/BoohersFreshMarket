@@ -43,9 +43,10 @@ footer a { color: inherit; }
 @media (max-width: 34rem) { .home .call { display: none; } .bar nav { order: 3; width: 100%; justify-content: space-between; gap: 0 .75rem; } }
 body { margin: 0; background: var(--bg); color: var(--cream); font: 400 1.0938rem/1.6 Karla, "Segoe UI", sans-serif; }
 a { color: inherit; text-underline-offset: .2em; } :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-h1, h2, .dish b, .big { font-family: "Bodoni Moda", Didot, Georgia, serif; font-weight: 500; line-height: 1.05; }
+h1, h2, .dish b, .big, .word { font-family: "Bodoni Moda", Didot, Georgia, serif; font-weight: 500; line-height: 1.05; }
 h2 { font-size: clamp(2.4rem, 5.6vw, 4.5rem); }
-.bar { padding: .8rem max(3vw, 1.1rem); } .brand { color: var(--cream); }
+.bar { padding: .8rem max(3vw, 1.1rem); } .brand { width: auto; color: var(--cream); font-size: 1.9rem; } .bar .brand { padding: 0; }
+.shot h1 { font-size: clamp(4rem, 13vw, 9.5rem); line-height: .95; }
 .btn { background: var(--gold); color: var(--bg); } .btn:hover { background: var(--cream); }
 .btn.alt { background: transparent; border-color: var(--cream); color: var(--cream); } .btn.alt:hover { background: var(--cream); color: var(--bg); }
 .home .top { position: absolute; z-index: 2; left: 0; right: 0; }
@@ -77,11 +78,12 @@ h2 { font-size: clamp(2.4rem, 5.6vw, 4.5rem); }
 .items { margin-top: 1rem; column-gap: 4rem; } .items li { break-inside: avoid; padding: .9rem 0; border-bottom: 1px solid #463528; } .items h3 { font-size: 1.25rem; } .items p { color: var(--soft); line-height: 1.45; } .prices { color: var(--soft); } .prices b { color: var(--gold); } .extra { margin-top: 1.25rem; }
 .ask { display: grid; gap: 2.5rem; padding: clamp(2.5rem, 6vw, 5rem) max(5vw, 1.25rem); background: var(--lift); } .ask h2 { color: var(--gold); margin-bottom: 1rem; }
 form { background: var(--cream); color: #241812; padding: clamp(1.25rem, 3vw, 2.25rem); } form .btn { background: #241812; color: #fff; } form .btn:hover { background: #8f2015; }
-footer { padding: 2.5rem max(5vw, 1.25rem); } .foot .logo { color: var(--gold); }
+footer { padding: 2.5rem max(5vw, 1.25rem); } .foot .word { display: block; margin-bottom: .5rem; font-size: 2.4rem; color: var(--gold); }
 @media (max-width: 26rem) { .dishes .dish { min-height: 17rem; } .dish span { padding: 3.5rem .8rem .9rem; } .dish i { margin-right: .5em; white-space: normal; } }
 @media (min-width: 48rem) { .items { columns: 2; } .ask { grid-template-columns: 1fr 1.2fr; } .about { grid-template-columns: 1.1fr 1fr; } }
 @media (min-width: 60rem) {
   .facts { grid-template-columns: repeat(3, 1fr); }
+  .shot h1 { font-size: min(11vw, 9.5rem); }
   .hero { grid-template-columns: 1fr 456px; } .feed { padding-top: 5rem; }
   .dishes { grid-template-columns: repeat(4, 1fr); grid-auto-rows: minmax(clamp(17rem, 24vw, 27rem), auto); } .dishes .dish { min-height: 0; } .w { grid-column: span 2; } .last { grid-column: auto; } .t { grid-row: span 2; }
 }
