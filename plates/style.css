@@ -58,14 +58,18 @@ h2 { font-size: clamp(2.4rem, 5.6vw, 4.5rem); }
 .shot .lead { margin-top: .9rem; font-size: 1.3rem; }
 .feed { width: 100%; max-width: 524px; margin: 0 auto; padding: 1.5rem 12px; }
 .feed h2 { font-size: 2.5rem; color: var(--gold); } .feed h2, .feed > p { padding: 0 .3rem; } .feed > p { margin: .5rem 0 1rem; color: var(--soft); }
-/* Photo mosaic */
-.dishes { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; grid-auto-flow: dense; padding: 10px; }
-/* The caption is part of the box's own height, so a long name or price makes the box taller instead of being cut off. */
+/* Slow slideshow of the restaurant. The script at the end of the page moves it. */
+.show { position: relative; padding: 10px 0; }
+.reel { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; } .reel::-webkit-scrollbar { display: none; }
+.reel img { flex: none; width: auto; height: clamp(17rem, 40vw, 36rem); max-width: none; }
+.pause { position: absolute; right: max(3vw, 1.1rem); bottom: 1.75rem; display: grid; place-items: center; width: 3rem; height: 3rem; padding: 0; border: 1px solid var(--cream); border-radius: 50%; background: rgba(20, 13, 9, .8); color: var(--cream); cursor: pointer; }
+.pause:hover { background: var(--cream); color: var(--bg); } .pause svg { width: 1.25rem; height: 1.25rem; fill: currentColor; }
+.pause .play, .pause.off .stop { display: none; } .pause.off .play { display: block; }
+/* The caption is part of the box's own height, so a long name makes the box taller instead of being cut off. */
 .dish { position: relative; display: flex; align-items: flex-end; overflow: hidden; min-height: 14rem; text-decoration: none; }
 .dish img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s; } .dish:hover img { transform: scale(1.05); }
 .dish span { position: relative; width: 100%; padding: 4rem 1.1rem 1.1rem; background: linear-gradient(transparent, rgba(20, 13, 9, .72) 55%, rgba(20, 13, 9, .92)); line-height: 1.35; }
-.dish i { display: inline-block; margin-right: .9em; font-style: normal; white-space: nowrap; }
-.dish b { display: block; margin-bottom: .2em; font-weight: 600; font-size: clamp(1.35rem, 2.6vw, 2.25rem); } .w, .last { grid-column: 1 / -1; min-height: 18rem; }
+.dish b { display: block; margin-bottom: .2em; font-weight: 600; font-size: clamp(1.35rem, 2.6vw, 2.25rem); }
 .about { display: grid; } .about img { width: 100%; height: 100%; object-fit: cover; }
 .story { padding: clamp(2.5rem, 6vw, 6rem) max(5vw, 1.25rem); align-self: center; } .story h2 { color: var(--gold); margin-bottom: 1.25rem; } .story p { font-size: clamp(1.2rem, 1.7vw, 1.4rem); max-width: 32em; }
 .facts { display: grid; gap: 1.75rem; padding: clamp(2.5rem, 5vw, 4rem) max(5vw, 1.25rem); background: var(--lift); } .facts h3 { font-size: 1rem; color: var(--gold); } .big { font-size: 2rem; margin: .2rem 0 .3rem; }
@@ -79,13 +83,12 @@ h2 { font-size: clamp(2.4rem, 5.6vw, 4.5rem); }
 .ask { display: grid; gap: 2.5rem; padding: clamp(2.5rem, 6vw, 5rem) max(5vw, 1.25rem); background: var(--lift); } .ask h2 { color: var(--gold); margin-bottom: 1rem; }
 form { background: var(--cream); color: #241812; padding: clamp(1.25rem, 3vw, 2.25rem); } form .btn { background: #241812; color: #fff; } form .btn:hover { background: #8f2015; }
 footer { padding: 2.5rem max(5vw, 1.25rem); } .foot .word { display: block; margin-bottom: .5rem; font-size: 2.4rem; color: var(--gold); }
-@media (max-width: 26rem) { .dishes .dish { min-height: 17rem; } .dish span { padding: 3.5rem .8rem .9rem; } .dish i { margin-right: .5em; white-space: normal; } }
+@media (max-width: 26rem) { .dish span { padding: 3.5rem .8rem .9rem; } }
 @media (min-width: 48rem) { .items { columns: 2; } .ask { grid-template-columns: 1fr 1.2fr; } .about { grid-template-columns: 1.1fr 1fr; } }
 @media (min-width: 60rem) {
   .facts { grid-template-columns: repeat(3, 1fr); }
   .shot h1 { font-size: min(11vw, 9.5rem); }
   .hero { grid-template-columns: 1fr 456px; } .feed { padding-top: 5rem; }
-  .dishes { grid-template-columns: repeat(4, 1fr); grid-auto-rows: minmax(clamp(17rem, 24vw, 27rem), auto); } .dishes .dish { min-height: 0; } .w { grid-column: span 2; } .last { grid-column: auto; } .t { grid-row: span 2; }
 }
 
 /* The bar for flipping between styles. Delete this block, and the bar in each page, once a style is picked. */

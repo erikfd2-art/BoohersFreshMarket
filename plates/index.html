@@ -17,7 +17,7 @@
 <header class="top">
   <div class="bar">
     
-    <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="catering.html">Catering</a><a href="#about">About us</a></nav>
+    <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="catering.html">Catering</a><a href="about.html">About us</a></nav>
     <a class="call" href="tel:+15179607419">(517) 960-7419</a>
   </div>
 </header>
@@ -39,21 +39,22 @@
       <a class="btn" href="https://www.facebook.com/boohersfreshmarket">See all posts on Facebook</a>
     </section>
   </div>
-  <div class="dishes">
-    <a class="dish w" href="menu.html#pasta"><img src="photos/chickenparm.jpg" width="1300" height="867" alt="Chicken Parmesan over spaghetti" loading="lazy"><span><b>Chicken Parmesan</b><i>Small $12</i> <i>Large $16</i></span></a>
-    <a class="dish t" href="menu.html#pasta"><img src="photos/alfredo.jpg" width="900" height="1350" alt="A forkful of fettuccine Alfredo" loading="lazy"><span><b>Fettuccine Alfredo</b><i>Small $12</i> <i>Large $16</i></span></a>
-    <a class="dish" href="menu.html#burgers"><img src="photos/jalapeno.jpg" width="1000" height="667" alt="Bacon jalapeño burger" loading="lazy"><span><b>Bacon jalapeño</b><i>Single $14</i> <i>Double $17</i></span></a>
-    <a class="dish" href="menu.html#starters"><img src="photos/mozzarella.jpg" width="1000" height="667" alt="Mozzarella sticks with marinara" loading="lazy"><span><b>Mozzarella sticks</b><i>Three pieces $4.50</i> <i>Six pieces $8</i></span></a>
-    <a class="dish w" href="menu.html#sandwiches"><img src="photos/meatball.jpg" width="1300" height="867" alt="Open meatball sandwich" loading="lazy"><span><b>Meatball sandwich</b><i>$14</i></span></a>
-    <a class="dish w" href="menu.html#sandwiches"><img src="photos/club.jpg" width="1300" height="867" alt="Club sandwich with fries" loading="lazy"><span><b>Club sandwich</b><i>$15</i></span></a>
-    <a class="dish" href="menu.html#burgers"><img src="photos/burger.jpg" width="900" height="1350" alt="The Booher Burger with fries, tomato and Booher Sauce" loading="lazy"><span><b>The Booher Burger</b><i>Single $12</i> <i>Double $15</i></span></a>
-    <a class="dish last" href="menu.html#pie"><img src="photos/piecase.jpg" width="900" height="1350" alt="Pies in the case" loading="lazy"><span><b>Whole pie</b><i>$20</i></span></a>
-  </div>
-  <section class="about" id="about">
-    <img src="photos/plating.jpg" width="1300" height="867" alt="Finishing a plate of spaghetti and meatballs in the kitchen" loading="lazy">
-    <div class="story"><h2>About us</h2>
-        <p>Booher's started with a teacher. After teaching in Napoleon, Craig Booher retired and decided to start a restaurant to serve his community.</p>
-        <p>His son-in-law, Devin, helped him get it going, and together they opened Booher's on May 6, 2020, right here in Napoleon, Michigan.</p></div>
+  <section class="show" aria-label="Photos of the restaurant">
+    <div class="reel" tabindex="0" role="group" aria-label="Photos, scroll sideways">
+      <img src="photos/place1.jpg" width="1100" height="734" alt="Two people in Booher&#39;s shirts in the dining room, with its yellow wall and hanging lamps" loading="lazy">
+      <img src="photos/place2.jpg" width="640" height="960" alt="Tables and teal chairs by the dining room windows" loading="lazy">
+      <img src="photos/place3.jpg" width="1100" height="734" alt="Finishing a plate of spaghetti and meatballs in the kitchen" loading="lazy">
+      <img src="photos/place4.jpg" width="640" height="960" alt="Pies in the case" loading="lazy">
+      <img src="photos/place5.jpg" width="1100" height="734" alt="A table for two beside the chef mural and the pie case" loading="lazy">
+      <img src="photos/place6.jpg" width="640" height="960" alt="The Boohers Diner and Market sign by the road, with its reflection in the water" loading="lazy">
+      <img src="photos/place7.jpg" width="1100" height="734" alt="Two people in Booher&#39;s shirts laughing with their arms around each other" loading="lazy">
+      <img src="photos/place8.jpg" width="640" height="960" alt="Hands working pie dough on a floured counter" loading="lazy">
+      <img src="photos/place9.jpg" width="1100" height="734" alt="Passing a finished plate out of the kitchen" loading="lazy">
+      <img src="photos/place10.jpg" width="640" height="960" alt="A lattice-top pie on the counter" loading="lazy">
+      <img src="photos/place11.jpg" width="1100" height="734" alt="A hanging lamp against the yellow dining room wall" loading="lazy">
+      <img src="photos/place12.jpg" width="640" height="960" alt="A bowl of soup on a table in the dining room" loading="lazy">
+    </div>
+    <button class="pause" type="button" aria-label="Pause the slideshow" hidden><svg class="stop" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg><svg class="play" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12-7.5z"/></svg></button>
   </section>
   <div class="facts"><div><h3>Hours</h3><p class="big">11 am to 8 pm</p><p>Monday to Saturday<br>Closed Sunday</p></div><div><h3>Find us in Napoleon</h3><p class="big">3405 Brooklyn Rd</p><p>Jackson, MI 49203<br><a href="https://www.google.com/maps/search/?api=1&amp;query=3405+Brooklyn+Rd+Jackson+MI+49203">Get directions</a></p></div><div><h3>Contact</h3><p class="big"><a href="tel:+15179607419">(517) 960-7419</a></p><p><a href="mailto:boohersfreshmarket@gmail.com">boohersfreshmarket@gmail.com</a></p></div></div>
 </main>
@@ -76,6 +77,31 @@
   frame.parentNode.style.height = frame.style.height = height + 'px';
   frame.src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent('https://www.facebook.com/boohersfreshmarket') +
     '&tabs=timeline&width=' + width + '&height=' + height + '&small_header=true&hide_cover=true&show_facepile=false&adapt_container_width=true';
+})();
+</script>
+<script>
+// The slideshow: slides the photos slowly to the left in an endless loop. It waits while someone touches,
+// swipes or tabs to it, and starts paused for people who ask their device for less motion.
+(function () {
+  var SPEED = 40; // pixels per second
+  var reel = document.querySelector('.reel'), button = document.querySelector('.pause');
+  var first = Array.from(reel.children), hold = 0, last = 0, at = 0, off = false;
+  first.forEach(function (photo) { var copy = photo.cloneNode(); copy.alt = ''; copy.setAttribute('aria-hidden', 'true'); reel.append(copy); });
+  function set(paused) { off = paused; button.classList.toggle('off', off); button.setAttribute('aria-label', off ? 'Play the slideshow' : 'Pause the slideshow'); }
+  function wait() { hold = performance.now() + 2500; }
+  button.hidden = false;
+  button.addEventListener('click', function () { hold = 0; set(!off); });
+  ['pointerdown', 'touchmove', 'touchend', 'wheel', 'keydown'].forEach(function (name) { reel.addEventListener(name, wait, { passive: true }); });
+  set(matchMedia('(prefers-reduced-motion: reduce)').matches);
+  requestAnimationFrame(function step(now) {
+    var gap = Math.min(now - last, 100), loop = reel.children[first.length].offsetLeft - first[0].offsetLeft;
+    last = now;
+    if (Math.abs(reel.scrollLeft - at) > 2) at = reel.scrollLeft; // someone swiped
+    if (!off && now > hold) at += SPEED * gap / 1000;
+    if (now > hold && at >= loop) at -= loop;
+    if (!off && now > hold) reel.scrollLeft = at;
+    requestAnimationFrame(step);
+  });
 })();
 </script>
 <!-- Style switcher: remove once a style is picked -->
